@@ -3,6 +3,16 @@
 Sistema de ponto para empresas brasileiras. **Em construção: fase 1 de 8 concluída.**
 Ainda não registra ponto e não tem validade fiscal.
 
+![Tela inicial do administrador, com o relógio do servidor e os totais de usuários e filiais](capturas/inicio.png)
+
+| Usuários | Auditoria |
+|---|---|
+| ![Lista de usuários com perfil, duas etapas e situação](capturas/usuarios.png) | ![Registros de auditoria com data, autor e ação](capturas/auditoria.png) |
+
+<img src="capturas/celular.png" width="300" alt="Tela inicial no celular">
+
+As pessoas e a empresa das imagens são fictícias.
+
 ## Como rodar no seu computador
 
 Você precisa apenas do [Node.js](https://nodejs.org) 22.12 ou mais novo. Abra um terminal nesta pasta.
